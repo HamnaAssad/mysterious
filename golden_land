@@ -1,0 +1,13 @@
+CREATE TABLE candy_store (
+    product_id INTEGER PRIMARY KEY,
+    product_name TEXT,
+    product_colour TEXT,
+    product_price INTEGER,
+    product_power TEXT
+);
+
+INSERT INTO candy_store (product_id, product_name, product_colour, product_price, product_power)
+VALUES
+    (1, 'sugar mountain', 'dust brown', 15, 'high sugar'),
+    (2, 'Chocolate Bar', 'brown', 2, 'low sugar'),
+    (3, 'Lollipop', 'rainbow', 10, 'medium sugar');
